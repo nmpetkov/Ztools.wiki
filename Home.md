@@ -43,4 +43,21 @@ Here you will find:
 
 ## Backup database
 
+### Create backup
+- Selected tables only - provide opportunity to backup selected tables only. By default all tables database in database are exported.
+- Export method - three methods are supported
+    1. Mysql dump in pure php/sql code.
+    2. Mysqldump with execution of mysqldump utility provided from MySql (shell command executed from the site).
+    3. Ztools original code.
+- Compression - may select none, or Gzip.
+- Create becup - start the procedure (may take long). 
+- Backups directory - configurable place, where backups are stored on the server. Usually in userdata sub directory in site root.
+
+### Past backups
+- List with past database backups, available in above mentioned directory.
+- Info for total files and occupied space.
+- Download - possibility to download selected file from the list.
+- Delete - possibility to delete selected files from the list (multi-select supported).
+- Restore (not yet ready!)
+
 ## PHP code execution
