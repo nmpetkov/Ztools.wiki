@@ -23,6 +23,7 @@ Here you will find:
 - Database name
 ### PHP info
 - Link to show on separate page, or directly in same page (configurable via settings)
+
 ## Client (browser) information
 Here you will find:
 ### General info
@@ -34,5 +35,7 @@ Here you will find:
 - Accept language (like: en-US,en;q=0.8)
 - Accept (like: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8)
 - Cookies (Display on new page)
+
 ## Backup database
-# #PHP code execution
+
+## PHP code execution
