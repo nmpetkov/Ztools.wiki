@@ -15,12 +15,14 @@ Here you will find:
 - Server IP address and port (like 12.112.125.111:80)
 - See details - go to page to analyze IP
 - Site root directory
+
 ### Database info
 - Database admin panel - link to admin panel, from your hosting provider (configurable via settings)
 - Database server (like: MySQL 5.5.40-cll)
 - Database driver (like pdo_mysql)
 - Database host
 - Database name
+
 ### PHP info
 - Link to show on separate page, or directly in same page (configurable via settings)
 
