@@ -61,3 +61,8 @@ Here you will find:
 - Restore (not yet ready!)
 
 ## PHP code execution
+
+This section is for developers. Provide powerful mechanism to execute code snippets, from within Zikula environment (system core functions and classes available).
+
+
+
