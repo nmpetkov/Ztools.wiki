@@ -6,6 +6,8 @@ This module Provides administrators of Zikula sites with various tools. For each
 - Client (browser) information
 - Backup database
 - PHP code execution
+All aspects of displayed information is configurable in module settings section.
+Access system allows site administrators to give  partial admin rights to a group (for example Site managers), and they will have access to some of the information, and to menu to make database backups.
 
 ## System information
 Here you will find:
@@ -64,5 +66,7 @@ Here you will find:
 
 This section is for developers. Provide powerful mechanism to execute code snippets, from within Zikula environment (system core functions and classes available).
 
-
-
+Possibilities:
+- List of scripts, store in secure plase on the server.
+- Create, edit, delete, execute, download each script.
+- Suitable code editor is providet (CodeMirror).
